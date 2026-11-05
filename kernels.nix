@@ -7,6 +7,8 @@
     version = "7.2.12";
     sha256 = "sha256-uxhGio3Il4qgDKpkRudT97baP+5Wtrfzixb5QwugLU8=";
   };
-  # 7.3 is soon to come out
-  #"7.3" = lib.fakeHash;
+  "7.3" = {
+    version = "7.3.9";
+    sha256 = "sha256-C042r/po3P6F/uRXXhdgBg+/XUexeU1j+VCcGl3MNK4=";
+  };
 }

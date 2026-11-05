@@ -1,0 +1,14 @@
+name: File Specific Workflow
+
+on:
+  push:
+    paths:
+      - 'kernels.nix'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run script
+

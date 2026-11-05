@@ -10,8 +10,8 @@
   patches = fetchFromGitHub {
     owner = "linux-surface";
     repo = "linux-surface";
-    rev = "668a0208b4a713641f7f04a73631008b1f522257"; # change this to an actaull tagged release ( can be recent )
-    hash = "sha256-RnlQMpIPTE+QbFlMMwq5Qj95tlVkyRkR8WqaPlivMXM=";
+    rev = "60fd07eeefe191545d9901bc5fd6e1f733a4045e"; # change this to an actaull tagged release ( can be recent )
+    hash = "sha256-uUvSe25v0L58TmEKfjXlDrqZg2f5LAq3lXKY6XcW7wE=";
   };
   buildSurfaceKernel =
     {
